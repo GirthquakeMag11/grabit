@@ -1,6 +1,6 @@
 # Coordinator
 
-Updated: 2026-12-27 00:15
+Updated: 2026-12-27 00:16
 
 ## Milestone
 - Milestone: v1 (the roadmap gives it no other name)
@@ -12,6 +12,7 @@ Updated: 2026-12-27 00:15
 ## Child sessions
 | Session | Work | Branch | Status | Handoff | Since |
 |---|---|---|---|---|---|
+| Phase 1: First Live Feed (phase-1) | `/gsd-autonomous --only 1 --interactive` | `claude/phase-01-first-live-feed-0711e5` | running | | 2026-12-27 00:16 |
 
 ## Waiting to land
 
