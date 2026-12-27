@@ -1,13 +1,13 @@
 # Coordinator
 
-Updated: 2026-12-27 00:14
+Updated: 2026-12-27 00:15
 
 ## Milestone
 - Milestone: v1 (the roadmap gives it no other name)
-- Discuss with `--auto`:
-- Owner takes part in discuss:
-- Launching phases automatically when earlier ones complete:
-- Retro action items:
+- Discuss with `--auto`: 2, 3, 4, 5, 6
+- Owner takes part in discuss: 1
+- Launching phases automatically when earlier ones complete: yes, with at most two phases running at once
+- Retro action items: reviewed with the owner
 
 ## Child sessions
 | Session | Work | Branch | Status | Handoff | Since |
